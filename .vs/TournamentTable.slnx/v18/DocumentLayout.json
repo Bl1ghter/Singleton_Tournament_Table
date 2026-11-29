@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual studio\\TournamentTable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|D:\\Visual studio\\TournamentTable\\tournamenttable\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|solutionrelative:tournamenttable\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|d:\\visual studio\\tournamenttable\\tournamenttable\\tournamenttablesingle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|solutionrelative:tournamenttable\\tournamenttablesingle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|D:\\Visual studio\\TournamentTable\\tournamenttable\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|solutionrelative:tournamenttable\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|d:\\visual studio\\tournamenttable\\tournamenttable\\tablestruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{249F0F4F-08D0-41E7-BAB2-26D043F4FA3A}|TournamentTable\\TournamentTable.csproj|solutionrelative:tournamenttable\\tablestruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TableStruct.cs",
+              "DocumentMoniker": "D:\\Visual studio\\TournamentTable\\TournamentTable\\TableStruct.cs",
+              "RelativeDocumentMoniker": "TournamentTable\\TableStruct.cs",
+              "ToolTip": "D:\\Visual studio\\TournamentTable\\TournamentTable\\TableStruct.cs",
+              "RelativeToolTip": "TournamentTable\\TableStruct.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:03:21.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TournamentTableSingle.cs",
+              "DocumentMoniker": "D:\\Visual studio\\TournamentTable\\TournamentTable\\TournamentTableSingle.cs",
+              "RelativeDocumentMoniker": "TournamentTable\\TournamentTableSingle.cs",
+              "ToolTip": "D:\\Visual studio\\TournamentTable\\TournamentTable\\TournamentTableSingle.cs",
+              "RelativeToolTip": "TournamentTable\\TournamentTableSingle.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAgwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:53:40.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Visual studio\\TournamentTable\\TournamentTable\\Form1.cs",
+              "RelativeDocumentMoniker": "TournamentTable\\Form1.cs",
+              "ToolTip": "D:\\Visual studio\\TournamentTable\\TournamentTable\\Form1.cs",
+              "RelativeToolTip": "TournamentTable\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:53:29.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Visual studio\\TournamentTable\\TournamentTable\\Form1.cs",
+              "RelativeDocumentMoniker": "TournamentTable\\Form1.cs",
+              "ToolTip": "D:\\Visual studio\\TournamentTable\\TournamentTable\\Form1.cs [Design]",
+              "RelativeToolTip": "TournamentTable\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:53:26.739Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

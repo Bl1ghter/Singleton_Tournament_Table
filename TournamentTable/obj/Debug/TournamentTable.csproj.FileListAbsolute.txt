@@ -1,0 +1,10 @@
+D:\Visual studio\TournamentTable\TournamentTable\bin\Debug\TournamentTable.exe.config
+D:\Visual studio\TournamentTable\TournamentTable\bin\Debug\TournamentTable.exe
+D:\Visual studio\TournamentTable\TournamentTable\bin\Debug\TournamentTable.pdb
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.csproj.AssemblyReference.cache
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.Form1.resources
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.Properties.Resources.resources
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.csproj.GenerateResource.cache
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.csproj.CoreCompileInputs.cache
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.exe
+D:\Visual studio\TournamentTable\TournamentTable\obj\Debug\TournamentTable.pdb
